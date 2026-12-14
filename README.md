@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 你好，我是 AI即世界
+# 👋 你好，我是 Taylor Chen
 
-*AI Agent 工程师 | 造 Claude Code 生态工具，写 AI Native 工程实践*
+*工程师 | Agent 工程实践 · 多 Agent 协作 | 博客 chen.zz.ac*
 
 </div>
 
