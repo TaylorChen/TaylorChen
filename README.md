@@ -2,7 +2,7 @@
 
 # 👋 你好，我是 Taylor Chen
 
-*工程师 | Agent 工程实践 · 多 Agent 协作 | 博客 chen.zz.ac*
+*工程师 | Agent 工程实践 · 多 Agent 协作*
 
 </div>
 
